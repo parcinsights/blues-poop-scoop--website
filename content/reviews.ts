@@ -98,7 +98,7 @@ export const reviews: Review[] = [
   {
     // FEATURED — the strongest quote on the site. Multi-dog household, reliability ("no flaking
     // or rescheduling"), and a yard that went from unusable to usable. It is also the only review
-    // that describes the exact household the $135 tier is priced for.
+    // that describes the exact household the $130 tier is priced for.
     featured: true,
     name: "Katherine Schneider",
     quote:

@@ -1426,7 +1426,7 @@ export function StatBand({ stats }: { stats: readonly Stat[] }) {
  * a buyer is most likely to be scrutinising.
  *
  * TWO COLUMNS OF MONEY, and they are the same number said twice: the monthly total that gets
- * invoiced, and what that works out to per visit. That is not padding. "$135 a month" and "$33.75 a
+ * invoiced, and what that works out to per visit. That is not padding. "$130 a month" and "$32.50 a
  * visit" are read by two different people — one is budgeting, the other is deciding whether a job
  * they could do themselves is worth the money — and the per-visit figure is the one that answers
  * the second. It is derived (see `perVisit`), so the two can never disagree.

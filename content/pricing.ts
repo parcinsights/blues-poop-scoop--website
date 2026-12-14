@@ -13,7 +13,7 @@ import { todo } from "./todo";
 import type { PriceTier } from "./types";
 
 /**
- * Rates as of 2026-09-04.
+ * Rates as of 2026-12-14.
  *
  * ONE FREQUENCY AND TWO TIERS, and both of those are cuts the client asked for — the every-other-week
  * column and the 5–6 dog row came off together. The reasoning was the same for each: a price grid is
@@ -22,13 +22,13 @@ import type { PriceTier } from "./types";
  * sold — it is quoted on request rather than advertised — and so is anything above four dogs. Both
  * routes out are `customQuote` below, which is why removing them from the grid loses no business.
  *
- * The 3–4 dog rate moved 145 → 135 at the same time.
+ * The 3–4 dog rate moved 145 → 135 at the same time, then 135 → 130 on 2026-12-14.
  *
  * History: the top two tiers were cut from 160/100 and 220/130 on 2026-08-06.
  */
 export const priceTiers: PriceTier[] = [
   { id: "1-2-dogs", name: "The Sidekick", dogs: "1–2 dogs", weekly: 100, featured: true },
-  { id: "3-4-dogs", name: "The Squad", dogs: "3–4 dogs", weekly: 135 },
+  { id: "3-4-dogs", name: "The Squad", dogs: "3–4 dogs", weekly: 130 },
 ];
 
 /**
@@ -114,8 +114,8 @@ export const VISITS_PER_MONTH = 4;
  * prevents is the obvious one: a rate change lands in `priceTiers` and the per-visit line beside it
  * quietly keeps the old arithmetic.
  *
- * Whole dollars where it divides evenly ("$25"), cents where it does not ("$33.75"). Rounding to
- * "$34" would overstate what a visit costs, which is a strange thing to do to your own price.
+ * Whole dollars where it divides evenly ("$25"), cents where it does not ("$32.50"). Rounding to
+ * "$33" would overstate what a visit costs, which is a strange thing to do to your own price.
  */
 export function perVisit(monthly: number): string {
   const value = monthly / VISITS_PER_MONTH;
